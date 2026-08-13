@@ -1,63 +1,24 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
-</head>
-<body>
-    <!DOCTYPE html>
-<html lang="en">
-<head>
   <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Simple Counter</title>
-
-  <style>
-    body {
-      text-align: center;
-      font-family: Arial;
-      margin-top: 100px;
-    }
-
-    h1 {
-      font-size: 50px;
-    }
-
-    button {
-      padding: 10px 20px;
-      font-size: 18px;
-      margin: 5px;
-      cursor: pointer;
-    }
-  </style>
+  <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
+  <div class="counter-card">
+    <div class="icon" aria-hidden="true">🔢</div>
+    <p class="eyebrow">Simple Counter</p>
+    <h1 id="count" aria-live="polite">0</h1>
 
-  <h1 id="count">0</h1>
-
-  <button onclick="increase()">+</button>
-  <button onclick="decrease()">-</button>
-  <button onclick="reset()">Reset</button>
-
+    <div class="button-row">
+      <button class="btn minus" onclick="decrease()" aria-label="Decrease count">-</button>
+      <button class="btn reset" onclick="reset()" aria-label="Reset count">Reset</button>
+      <button class="btn plus" onclick="increase()" aria-label="Increase count">+</button>
+    </div>
+  </div>
+  <script src="script.js"></script>
 </body>
-
-  <script>
-    let count = 0;
-
-    function increase() {
-      count++;
-      document.getElementById("count").innerText = count;
-    }
-
-    function decrease() {
-      count--;
-      document.getElementById("count").innerText = count;
-    }
-
-    function reset() {
-      count = 0;
-      document.getElementById("count").innerText = count;
-    }
-  </script>
 </html>
